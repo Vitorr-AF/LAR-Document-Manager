@@ -1,0 +1,11 @@
+preencher.py
+MODELO CONTRATO LOCAÇÃO.docx
+LAR Document Manager.spec
+dados.json
+base_ex.py
+base_ex.spec
+venv/
+ui aluguel
+dist/
+build/
+ui/__pycache__/
